@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма заявки — Хоккей</title>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body id="top">
+<nav aria-label="Основная навигация">
+<ul id="site-nav">
+  <li><a href="index.html">Главная</a></li>
+  <li><a href="guide.html">О хоккее</a></li>
+  <li><a href="equipment.html">Экипировка</a></li>
+  <li><a href="tickets.html" aria-current="page" title="Текущая страница">Форма заявки</a></li>
+  <li><a href="about.html">Студент и программа</a></li>
+</ul>
+</nav>
+<main>
+<h1>Заявка на посещение хоккейного матча</h1>
+<p>Разделы страницы:</p>
+<ul>
+  <li><a href="#request">Форма заявки</a></li>
+  <li><a href="#sending">Отправка данных</a></li>
+</ul>
+<section id="request">
+<h2>Раздел 1. Форма заявки</h2>
+<p>Учебная форма. Реальные билеты не бронируются.</p>
+<form action="https://httpbin.org/get" method="get" target="_blank" rel="noopener" novalidate>
+  <input type="hidden" name="request_type" value="hockey_visit">
+  <label>Имя:
+    <input type="text" name="visitor_name" value="Болельщик">
+  </label>
+  <label>Встреча:
+    <select name="match_name">
+      <option value="student_friendly">Студенческий товарищеский матч</option>
+      <option value="open_training">Открытая тренировка</option>
+      <option value="hockey_evening">Хоккейный вечер</option>
+    </select>
+  </label>
+  <label>Количество билетов:
+    <input type="number" name="ticket_count" value="2">
+  </label>
+  <fieldset>
+    <legend>Формат посещения</legend>
+    <label><input type="radio" name="visit_format" value="with_friends" checked> С друзьями</label>
+    <label><input type="radio" name="visit_format" value="solo"> Один</label>
+    <label><input type="radio" name="visit_format" value="family"> С семьёй</label>
+  </fieldset>
+  <label>Пожелание:
+    <textarea name="visit_comment" rows="3">Хотелось бы места рядом.</textarea>
+  </label>
+  <p><button type="submit">Отправить</button> <button type="reset">Сбросить</button></p>
+</form>
+<p><a href="#top">К началу страницы</a></p>
+</section>
+<section id="sending">
+<h2>Раздел 2. Отправка данных</h2>
+<p>Форма отправляет данные на удалённый сервер httpbin.org. В новой вкладке открывается ответ сервера: в разделе <code>args</code> показаны переданные значения.</p>
+<p>Все встречи — учебные примеры. Для проверки используйте вымышленные данные.</p>
+<p><a href="#top">К началу страницы</a></p>
+</section>
+</main>
+<footer>
+  <p>Сидоренко Михаил. Контрольная работа № 2.</p>
+  <p><a href="../index.html">Контрольная № 1</a> | <a href="#top">К началу страницы</a></p>
+</footer>
+</body>
+</html>
